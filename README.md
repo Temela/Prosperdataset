@@ -5,14 +5,11 @@ Analyze and visualize loan data from Prosper Marketplace, a peer-to-peer lending
 
 ---
 
-## 📁 Folder Structure
+## 📁 Files
 
-```
-📁 data/         → Raw Prosper loan data (CSV)
-📄 notebook/     → Prosper_Loan_Analysis.ipynb
-📄 README.md     → Project overview
-📄 LICENSE       → Open source license (MIT)
-```
+- [Analysis as a PDF](Prosper%20Project%20Notebook%20%20%281%29.pdf)
+- [Analysis as a web page](Prosper%20Project%20Notebook%20%20%281%29.html) (download to view)
+- The working notebook is in [Temela/Prosper-](https://github.com/Temela/Prosper-)
 
 ---
 
@@ -41,18 +38,6 @@ Explore key trends and risk factors in peer-to-peer lending, including:
 - Longer loan terms (60 months) often carry higher risks.
 - Debt-to-income ratio plays a critical role in loan approval and delinquency.
 - Most loans are clustered around credit scores of 650–750.
-
----
-
-## 📈 Sample Visuals
-
-You may include visual charts such as:
-- Interest Rate vs Credit Score
-- Distribution of Loan Term
-- Loan Status Breakdown
-- Borrower Income vs Loan Amount
-
- 
 
 ---
 
